@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<style>
+body{width:268px;margin:0;padding:20px;background:#121824;color:#f4f6fc;font:14px/1.6 "Microsoft YaHei",sans-serif}
+header,label{display:flex;align-items:center;justify-content:space-between}
+header{font-size:18px;font-weight:bold} input{accent-color:#69dfbf}
+input[type=checkbox]{width:20px;height:20px}
+section{margin:16px 0;padding:18px 6px;text-align:center;background:linear-gradient(125deg,#26576a,#73574b);border-radius:10px}
+span{display:inline-block;padding:4px 10px;border-radius:6px;color:#ffe397;line-height:1.35}
+b{color:white}input[type=range]{width:100%;margin:8px 0 16px}
+output{color:#69dfbf}button{border:1px solid #465065;background:none;color:white;border-radius:8px;width:100%;padding:8px;cursor:pointer}
+p{color:#bec9da;font-size:13px;margin-bottom:0}
+</style>
+<header>双语放映室<input id="enabled" type="checkbox" aria-label="启用双语字幕"></header>
+<section><span id="preview"><b>Look closer.</b><br>仔细看看。</span></section>
+<label for="size">字幕大小<output id="scale"></output></label>
+<input id="size" type="range" min="60" max="160" step="5">
+<label for="opacity">背景不透明度<output id="alpha"></output></label>
+<input id="opacity" type="range" min="0" max="100" step="5">
+<button id="reset">恢复默认位置和样式</button>
+<p>在 YouTube 开启 CC，选择英文或英文（自动生成）。拖动字幕可调整位置。</p>
+<script src="popup.js"></script></html>

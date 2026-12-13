@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "双语放映室 · YouTube",
+  "version": "1.0.0",
+  "description": "打开英文 CC，显示英文和简体中文双语字幕。",
+  "permissions": ["storage"],
+  "action": {"default_popup":"popup.html"},
+  "content_scripts": [{
+    "matches":["https://www.youtube.com/*"],
+    "js":["cues.js","player.js"],
+    "run_at":"document_start"
+  }]
+}
